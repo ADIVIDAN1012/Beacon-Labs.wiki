@@ -1,0 +1,44 @@
+{
+  "Builtins": [
+    {
+      "desc": "Get type of variable",
+      "code": "x = 5\noutput(kind(x))"
+    },
+    {
+      "desc": "Ask user for input and show message",
+      "code": "name = ask()\noutput(\"Hello, |name|\")"
+    }
+  ],
+  "Functions": [
+    {
+      "desc": "Define and call a function",
+      "code": "spec greet(name):\n    output(\"Welcome, |name|!\")\ngreet(\"Beacon\")"
+    },
+    {
+      "desc": "Lambda function example",
+      "code": "double = den x: x * 2\noutput(double(4))"
+    }
+  ],
+  "Classes": [
+    {
+      "desc": "Basic blueprint with constructor",
+      "code": "blueprint Person:\n    spec prep(own, name):\n        own.name = name\n    spec greet(own):\n        output(\"Hi, I am |own.name|!\")\n\np = Person(\"Aadi\")\np.greet()"
+    }
+  ],
+  "ControlFlow": [
+    {
+      "desc": "If-else block",
+      "code": "x = 7\ncheck x > 5:\n    output(\"Greater than 5\")\naltern:\n    output(\"Less or equal\")"
+    },
+    {
+      "desc": "Traverse loop",
+      "code": "traverse i from 1 to 5:\n    output(\"Number: |i|\")"
+    }
+  ],
+  "ErrorHandling": [
+    {
+      "desc": "Try-trap block",
+      "code": "attempt:\n    x = 10 / 0\ntrap Blame as e:\n    output(\"Error: |e|\")"
+    }
+  ]
+}
