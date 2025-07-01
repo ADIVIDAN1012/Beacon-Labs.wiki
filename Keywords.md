@@ -4,6 +4,22 @@ Beacon is a Universal User-Oriented Programming language. This page contains a f
 
 ---
 
+## 📚 Navigation
+
+- 👉 [Home](Home)
+- 📌 [Built-in Functions](Builtins)
+- 🧠 [Syntax Rules](Syntax-Rules)
+- 🧮 [Data Types](Data-Types)
+- 📂 [File Handling](File-Handling)
+- 🧵 [Concurrency](Concurrency)
+- 🚨 [Error Handling](Error-Handling)
+- 🧱 [Classes & OOP](OOP)
+- 🎯 [Examples](Examples)
+- 🧰 [Standard Library](Standard-Library)
+- 🧾 [Keywords](Keywords) ← you are here
+
+---
+
 ## 🔐 Access Control
 
 | Keyword   | Meaning             |
@@ -196,24 +212,22 @@ Beacon is a Universal User-Oriented Programming language. This page contains a f
 
 ---
 
-## 🔣 Miscellaneous
+## 🎲 Miscellaneous
 
-| Keyword   | Meaning             |
-|-----------|---------------------|
-| Authen    | Assert/verify       |
-| Transform | Map                 |
-| Condense  | Reduce              |
-| Solve     | Evaluate/run code   |
-| Erase     | Delete variable     |
+| Keyword   | Meaning           |
+|-----------|-------------------|
+| Authen    | Assert/verify     |
+| Transform | Map               |
+| Condense  | Reduce            |
+| Solve     | Evaluate/run code |
+| Erase     | Delete variable   |
 
 ---
 
 ## 💬 Comments
 
-- *Single-line* comment: < ... >
-- *Multi-line* comment: <^ ... ^>
-- *Function docstring*: Note: "..."
+- Single-line: < this is a comment >
+- Multi-line: <^ this is a multi-line comment ^>
+- Docstring: Note: "Describe your function here."
 
 ---
-
-Maintained by [Beacon Foundation](mailto:aadityasadhu50@gmail.com)
