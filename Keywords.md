@@ -1,22 +1,22 @@
-# Beacon Language – Keywords
+# 🔑 Beacon Language – Keywords
 
-Beacon is a Universal User-Oriented Programming language. This page contains a full reference of its core language *keywords*, categorized by purpose.
+*Beacon* is a Universal User-Oriented Programming language. This page contains a full reference of its core language keywords, categorized by purpose.
 
 ---
 
 ## 📚 Navigation
 
-- 👉 [Home](Home)
-- 📌 [Built-in Functions](Builtins)
-- 🧠 [Syntax Rules](Syntax-Rules)
+- 🏠 [Home](Home)
+- 🔧 [Built-in Functions](Builtins)
+- 🧠 [Syntax Rules](Syntax-Guide)
 - 🧮 [Data Types](Data-Types)
 - 📂 [File Handling](File-Handling)
 - 🧵 [Concurrency](Concurrency)
-- 🚨 [Error Handling](Error-Handling)
-- 🧱 [Classes & OOP](OOP)
+- 🚨 [Error Handling](ErrorHandling)
+- 🧱 [Classes & OOP](Classes)
 - 🎯 [Examples](Examples)
-- 🧰 [Standard Library](Standard-Library)
-- 🧾 [Keywords](Keywords) ← you are here
+- 📦 [Standard Library](Standard-Library)
+- 🔑 [Keywords](Keywords) ← you are here
 
 ---
 
@@ -226,8 +226,10 @@ Beacon is a Universal User-Oriented Programming language. This page contains a f
 
 ## 💬 Comments
 
-- Single-line: < this is a comment >
-- Multi-line: <^ this is a multi-line comment ^>
+- Single-line: < this is a comment >  
+- Multi-line: <^ this is a multi-line comment ^>  
 - Docstring: Note: "Describe your function here."
 
 ---
+
+© Beacon Foundation • Created by Aaditya Sadhu
