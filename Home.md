@@ -5,27 +5,27 @@ Beacon is a high-level, dynamically typed programming language that integrates *
 ## 📚 Language Reference
 
 ### Core Concepts
-- **[Universal User-Oriented Programming (UOP)](UOP.md)**: The design philosophy behind Beacon.
-- **[Syntax Guide](Syntax.md)**: A complete reference to language syntax.
-- **[Keywords Reference](Keywords.md)**: Dictionary of all reserved words.
+- **[Universal User-Oriented Programming (UOP)](UOP)**: The design philosophy behind Beacon.
+- **[Syntax Guide](Syntax)**: A complete reference to language syntax.
+- **[Keywords Reference](Keywords)**: Dictionary of all reserved words.
 
 ### Standard Library
-- **[Built-in Functions](builtins.md)**: Core functions like `ask`, `show`, `convert`.
-- **[Standard Library](Lib.md)**: Math, Strings, and other utilities.
+- **[Built-in Functions](builtins)**: Core functions like `ask`, `show`, `convert`.
+- **[Standard Library](Lib)**: Math, Strings, and other utilities.
 
 ### Features
-- **[Control Flow, Loops, and Logic](Syntax.md#control-flow)**
-- **[Classes and Objects](Syntax.md#object-oriented-syntax)**
-- **[Error Handling](error.md)**
-- **[Modules and Toolkits](toolkit.md)**
-- **[Interfaces (Bridges)](Bridge.md)**
+- **[Control Flow, Loops, and Logic](Syntax#control-flow)**
+- **[Classes and Objects](Syntax#object-oriented-syntax)**
+- **[Error Handling](error)**
+- **[Modules and Toolkits](toolkit)**
+- **[Interfaces (Bridges)](Bridge)**
 
 ## 🛠️ Usage & Guides
 
 - **[Installation and Setup](https://github.com/ADIVIDAN1012/Beacon-Labs#installation)** (Main Repo)
-- **[Language Examples](Examples.md)**
-- **[Contributing Guide](CONTRIBUTING.md)**
-- **[Release Notes](RELEASE_NOTES.md)**
+- **[Language Examples](Examples)**
+- **[Contributing Guide](CONTRIBUTING)**
+- **[Release Notes](RELEASE_NOTES)**
 
 ## 🔗 External Links
 
