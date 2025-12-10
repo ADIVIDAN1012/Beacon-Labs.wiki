@@ -23,9 +23,11 @@ Beacon is a high-level, dynamically typed programming language that integrates *
 ## 🛠️ Usage & Guides
 
 - **[Installation and Setup](https://github.com/ADIVIDAN1012/Beacon-Labs#installation)** (Main Repo)
+- **[Getting Started](Getting-Started)** - Your first Beacon program
 - **[Language Examples](Examples)**
 - **[Contributing Guide](CONTRIBUTING)**
-- **[Release Notes](RELEASE_NOTES)**
+- **[Release Notes v2.0.0](Release-v2.0.0)** - Latest release (Pack Collections!)
+- **[Release Notes v1.1.0](RELEASE_NOTES)** - Dynamic type conversion
 
 ## 🔗 External Links
 

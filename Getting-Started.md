@@ -45,25 +45,29 @@ Keep your logic modular and clean.
 
 ## ▶ 4. Running Your First Program
 
-Open terminal in your project folder and run:
+Beacon uses a two-step execution process:
 
-bash
-python beacon.py main.bpl
+1. **Compile to JSON AST** (using Python frontend):
+```bash
+python -m src.frontend.parser main.bpl
+```
 
+2. **Execute with C Runtime**:
+```bash
+BPL.exe main.bpl.json
+```
 
-*(Replace with ./beacon.exe main.bpl if using compiled binary)*
-
-This executes your Beacon code. You can also create a .bat or .sh launcher for easier access.
+This architecture provides near-native performance through the optimized C runtime.
 
 ---
 
 ## 📝 5. Hello, Beacon!
 
-beacon
-output("Hello, Beacon World!")
+```beacon
+show "Hello, Beacon World!"
+```
 
-
-Save it as main.bpl and run to see the output.
+Save it as `main.bpl`, compile and run to see the output.
 
 ---
 
