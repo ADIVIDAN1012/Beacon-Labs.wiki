@@ -1,22 +1,22 @@
-# 🚀 Getting Started with Beacon
+# 🚀 Getting Started with Nervestack
 
-Welcome to the Beacon Programming Language! This guide will help you quickly set up your environment and run your first .bpl file.
+Welcome to the Nervestack Programming Language! This guide will help you quickly set up your environment and run your first .NSPL file.
 
 ---
 
-## 📥 1. Download Beacon
+## 📥 1. Download Nervestack
 
-Download the latest release of Beacon from GitHub:
+Download the latest release of Nervestack from GitHub:
 
-👉 [Download Beacon](https://github.com/ADIVIDAN1012/Beacon-Labs/releases)
+👉 [Download Nervestack](https://github.com/ADIVIDAN1012/Nervestack-Labs/releases)
 
-Extract the files and ensure you have access to the Beacon interpreter or compiler (usually a .exe or .py runner depending on your platform).
+Extract the files and ensure you have access to the Nervestack interpreter or compiler (usually a .exe or .py runner depending on your platform).
 
 ---
 
 ## 🛠 2. Requirements
 
-Beacon is lightweight. You'll only need:
+Nervestack is lightweight. You'll only need:
 
 - A modern code editor (e.g., VS Code)
 - Python (if the runner is Python-based)
@@ -28,13 +28,13 @@ No setup or installation needed beyond download and extract.
 
 ## 📂 3. File Structure
 
-Your .bpl files (Beacon source code) should follow this structure:
+Your .NSPL files (Nervestack source code) should follow this structure:
 
 
 your_project/
-├── main.bpl
+├── main.NSPL
 ├── utils/
-│   └── helper.bpl
+│   └── helper.NSPL
 └── data/
     └── sample.txt
 
@@ -45,29 +45,29 @@ Keep your logic modular and clean.
 
 ## ▶ 4. Running Your First Program
 
-Beacon uses a two-step execution process:
+Nervestack uses a two-step execution process:
 
 1. **Compile to JSON AST** (using Python frontend):
 ```bash
-python -m src.frontend.parser main.bpl
+python -m src.frontend.parser main.NSPL
 ```
 
 2. **Execute with C Runtime**:
 ```bash
-BPL.exe main.bpl.json
+NSPL.exe main.NSPL.json
 ```
 
 This architecture provides near-native performance through the optimized C runtime.
 
 ---
 
-## 📝 5. Hello, Beacon!
+## 📝 5. Hello, Nervestack!
 
-```beacon
-show "Hello, Beacon World!"
+```Nervestack
+show "Hello, Nervestack World!"
 ```
 
-Save it as `main.bpl`, compile and run to see the output.
+Save it as `main.NSPL`, compile and run to see the output.
 
 ---
 
@@ -79,7 +79,7 @@ Save it as `main.bpl`, compile and run to see the output.
 
 ---
 
-Start building user-centric programs with Beacon today!
+Start building user-centric programs with Nervestack today!
 
 🧭 Happy Coding!  
-— Beacon Foundation
+— Nervestack Foundation

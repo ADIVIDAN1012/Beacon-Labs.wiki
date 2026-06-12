@@ -5,7 +5,7 @@
 ```
 spec greet(name):
     output("Welcome, |name|!")
-greet("Beacon")
+greet("Nervestack")
 ```
 
 ## Lambda function example

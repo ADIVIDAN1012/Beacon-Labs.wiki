@@ -1,11 +1,11 @@
-# Welcome to the Beacon Language Wiki
+# Welcome to the Nervestack Language Wiki
 
-Beacon is a high-level, dynamically typed programming language that integrates **Object-Oriented Programming (OOP)** with the **Universal User-Oriented Programming (UOP)** paradigm. This wiki serves as the comprehensive documentation for the language.
+Nervestack is a high-level, dynamically typed programming language that integrates **Object-Oriented Programming (OOP)** with the **Universal User-Oriented Programming (UOP)** paradigm. This wiki serves as the comprehensive documentation for the language.
 
 ## 📚 Language Reference
 
 ### Core Concepts
-- **[Universal User-Oriented Programming (UOP)](UOP)**: The design philosophy behind Beacon.
+- **[Universal User-Oriented Programming (UOP)](UOP)**: The design philosophy behind Nervestack.
 - **[Syntax Guide](Syntax)**: A complete reference to language syntax.
 - **[Keywords Reference](Keywords)**: Dictionary of all reserved words.
 
@@ -22,8 +22,8 @@ Beacon is a high-level, dynamically typed programming language that integrates *
 
 ## 🛠️ Usage & Guides
 
-- **[Installation and Setup](https://github.com/ADIVIDAN1012/Beacon-Labs#installation)** (Main Repo)
-- **[Getting Started](Getting-Started)** - Your first Beacon program
+- **[Installation and Setup](https://github.com/ADIVIDAN1012/Nervestack-Neuron-Institute-NNI#installation)** (Main Repo)
+- **[Getting Started](Getting-Started)** - Your first Nervestack program
 - **[Language Examples](Examples)**
 - **[Contributing Guide](CONTRIBUTING)**
 - **[Release Notes v2.0.0](Release-v2.0.0)** - Latest release (Pack Collections!)
@@ -31,8 +31,8 @@ Beacon is a high-level, dynamically typed programming language that integrates *
 
 ## 🔗 External Links
 
-- [Main Repository](https://github.com/ADIVIDAN1012/Beacon-Labs)
-- [Issue Tracker](https://github.com/ADIVIDAN1012/Beacon-Labs/issues)
+- [Main Repository](https://github.com/ADIVIDAN1012/Nervestack-Neuron-Institute-NNI)
+- [Issue Tracker](https://github.com/ADIVIDAN1012/Nervestack-Neuron-Institute-NNI/issues)
 
 ---
-*Maintained by Beacon Labs.*
+*Maintained by Nervestack Neuron Institute (NNI).*

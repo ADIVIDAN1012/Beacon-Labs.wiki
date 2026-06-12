@@ -12,7 +12,7 @@
   "Functions": [
     {
       "desc": "Define and call a function",
-      "code": "spec greet(name):\n    output(\"Welcome, |name|!\")\ngreet(\"Beacon\")"
+      "code": "spec greet(name):\n    output(\"Welcome, |name|!\")\ngreet(\"Nervestack\")"
     },
     {
       "desc": "Lambda function example",
